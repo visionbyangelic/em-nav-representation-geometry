@@ -13,6 +13,12 @@
 
 </div>
 
+## Watch: the 2-minute explainer on YouTube
+
+[![I Gave a Tiny AI Brain Rules and No Map at All. Can It Escape the Maze?](assets/em-nav-youtube-thumbnail.jpg)](https://youtu.be/ssZD4YcOeYo)
+
+[Watch the 2-minute explainer on YouTube](https://youtu.be/ssZD4YcOeYo): a tiny AI gets brain rules and no map at all, in plain English. The video has no results in it, the results are in section 9.
+
 > ### 💡 The Project in Plain English
 >
 > We tested whether forcing an AI to obey the same rules a real brain does (firing in short electrical pulses instead of constant numbers, using barely any of its neurons at once, and remembering where it's been) causes it to build a "mental map" of its surroundings on its own, the same way animals do, using only 32 tiny neurons and no GPS.
@@ -272,6 +278,8 @@ python evaluate_decision_gate.py
 ## Repository File Map
 
 ```text
+├── assets/                           # YouTube thumbnail for the narrated explainer video
+│   └── em-nav-youtube-thumbnail.jpg  # Video thumbnail (1280x720)
 ├── Docs/                             # Research proposal, Medium article, and project logs
 │   ├── MEDIUM_ARTICLE.md             # Complete publication-ready Medium article draft
 │   ├── EM-NAV_Research_Proposal.md   # Initial pre-registration proposal
